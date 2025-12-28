@@ -1,0 +1,41 @@
+.first{
+  width: 350px;
+    height: 350px; 
+ border-radius:100px;
+ border: 10px solid rgb(101, 4, 4);
+}
+h1{
+    background-color:rgb(128, 44, 44);
+    border-radius:50px;
+    width: 400px;
+    
+}  
+
+p{
+ font-family: sans-serif;
+color: rgb(101, 4, 4);
+}
+.two{
+  width: 400px;
+    height:300px; 
+ border-radius:100px;
+ border: 10px solid rgb(101, 4, 4) ;
+}
+
+.three{
+   width: 500px;
+    height:300px; 
+ border-radius:50px;
+ border: 10px solid rgb(101, 4, 4);
+}
+.four{
+  width: 500px;
+    height:350px; 
+ border-radius:100px;
+ border: 10px solid rgb(101, 4, 4);
+}
+
+.a{
+  
+ 
+}
